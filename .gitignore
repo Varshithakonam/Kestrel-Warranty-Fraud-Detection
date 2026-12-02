@@ -1,0 +1,22 @@
+# Confidential datasets
+data/
+
+# Model files
+models/
+*.pkl
+*.joblib
+
+# Prediction outputs and reports
+outputs/
+FINAL_REPORT.md
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
