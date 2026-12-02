@@ -79,7 +79,7 @@ The results indicate that the current model does not yet reliably prioritize fra
 
 Generated fraud-risk scores for 2,252 unlabelled claims.
 
-Output file: `outputs/submission.csv`
+Output file: `predictions.csv` (repository root)
 
 Validated:
 - Correct number of records
