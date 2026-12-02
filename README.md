@@ -61,7 +61,7 @@ The current model has weak predictive performance and requires further improveme
 ## Output
 The model generates fraud-risk scores for 2,252 unlabelled claims.
 
-Output location: `outputs/submission.csv`
+Output file: predictions.csv (repository root)
 
 ## Confidentiality
 The original dataset and all customer or operational information are confidential and must not be uploaded to a public repository.
