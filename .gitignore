@@ -6,10 +6,6 @@ models/
 *.pkl
 *.joblib
 
-# Prediction outputs and reports
-outputs/
-FINAL_REPORT.md
-
 # Python environment
 .venv/
 venv/
